@@ -79,15 +79,24 @@ Get-Date -Format 'yyyy-MM-dd HH:mm:ss'
 - **直接在主分支 `master` 上进行本项目的日常编辑、提交和推送。** 除非用户明确要求，不新建功能分支、`codex/*` 分支、额外 worktree 或拉取请求。
 - 开始工作先检查 `git status` 和当前分支，了解用户已有的修改。需要切回 `master` 时保留所有已有工作，不为切换分支而丢弃修改。
 - 涉及提交和推送时，查看远程配置及同步状态，先获取远程最新信息。在能够快进时同步主分支；存在分歧时保留双方提交并处理冲突，不通过强制推送或重置覆盖远程工作。
-- 提交说明沿用已有记录的 Conventional Commits 风格：`type(scope): description`，使用简洁明确的描述。例如：
+- 提交说明沿用近期记录的 Conventional Commits 中文风格，格式为 `type(scope): 简明中文描述`（英文冒号后留一个半角空格，标题末尾不加句号）：
+    - **`type`**：文章新增/更新、配图补充及站点文案调整使用 `docs`；功能修复使用 `fix`；新增功能使用 `feat`；其他维护事项按实际使用 `chore` 等类型。
+    - **`scope`**：填写文章主题、工具名或模块名，优先使用简洁的英文小写或连字符形式（如 `mapgis`、`typora`、`zotero`、`agent-skill`、`config`、`project`），专有缩写可保留大写（如 `WSL`），无合适英文简称时可使用简短中文（如 `PDF下载`）。
+    - **`description`**：使用简体中文，以明确动词开头（如“添加…”、“更新…”、“修复…”）；同时提交文章配图时，可在末尾注明“及相关图片”或具体图示内容。
+    - **可选正文**：单次改动简单时仅写一行标题即可；改动较多时，在标题下方空一行，用 `- ` 无序列表逐条说明主要变更点（每条末尾不加句号）。
 
 ```text
-docs(7zip): add Windows compression and extraction guide
-docs(project): document writing and Git conventions
-fix(theme): correct article image paths
+docs(zotero): 添加Zotero PDF翻译插件安装与配置教程及相关图片
+docs(typora): 更新Windows下Typora破解激活教程，添加详细步骤与相关图片
+docs(config): 更新首页横幅标题和副标题为中文
+docs(mapgis): 添加桌面二次开发三点避坑指南
+
+- 说明 .NET Framework 4.0 开发依赖与启动配置
+- 介绍 Object 目录优先的 DLL 引用顺序
+- 说明项目平台与 MapGIS 组件位数的匹配方法
+- 添加五张操作截图及对应图注
 ```
 
-- 文章与说明文档使用 `docs`，功能修复使用 `fix`，新增功能使用 `feat`，维护事项按实际情况选择 `chore` 等类型。
 - 提交前审查实际 diff 和暂存区，确保没有意外文件、凭据或构建产物。用户要求“全部变更”时，纳入所有应被版本控制的变更，不遗漏已有改动。
 - 不提交 `public/`、`db.json`、`node_modules/`、`.deploy*/` 等被忽略的生成内容，不用强制添加绕过 `.gitignore`。
 - 按用户已授权的范围完成 Git 操作。已要求提交和推送时直接完成，不重复请求确认；仅要求编辑文件时，不自行把推送当作必须步骤。
