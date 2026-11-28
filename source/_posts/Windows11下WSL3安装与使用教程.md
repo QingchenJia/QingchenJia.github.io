@@ -110,7 +110,7 @@ Windows 浏览器能使用代理，并不表示 Linux 命令自动使用了它�
 
 #### 2.启用镜像网络、DNS隧道与自动代理
 
-![](../Windows11下WSL3安装与使用教程/WSL-network-setting.png)
+![WSL3图形界面网络设置（镜像模式、DNS隧道与自动代理）](../Windows11下WSL3安装与使用教程/WSL-network-setting.png)
 
 _如上图所示， WSL3 现支持直接通过 GUI 进行网络配置，将网络模式设置为 mirror ，并启用自动代理和 DNS 代理。_
 

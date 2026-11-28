@@ -22,7 +22,7 @@ tags:
 
 访问`docker-ce`镜像网页，根据提示依次操作即可完成`docker`的安装。
 
-![](../Nacos微服务注册中心Docker部署/AliyunMirror.png)
+![阿里云Docker CE镜像源页面](../Nacos微服务注册中心Docker部署/AliyunMirror.png)
 
 _图 1：阿里云 Docker CE 镜像页面，提供 Docker 安装与镜像源配置说明。_
 
@@ -124,7 +124,7 @@ MYSQL_SERVICE_DB_PARAM=characterEncoding=utf8&connectTimeout=1000&socketTimeout=
 
 访问`Nacos`的`GitHub`仓库，进入`Release`中找到对应版本，下载对应压缩包，解压后获取`SQL`文件。
 
-![](../Nacos微服务注册中心Docker部署/NacosGitHubRelease.png)
+![Nacos的GitHub Releases发布页面](../Nacos微服务注册中心Docker部署/NacosGitHubRelease.png)
 
 _图 2：Nacos 的 GitHub Releases 页面，可下载对应版本的发行包并获取数据库初始化文件。_
 
@@ -140,7 +140,7 @@ docker run -d --name nacos --env-file ./custom.env -p 8848:8848 -p 9848:9848 -p 
 
 `<version_tag>`为对应拉取的镜像版本标记，可预先进入[`docker`官方镜像仓库](https://registry.hub.docker.com/)检索所需版本号。
 
-![](../Nacos微服务注册中心Docker部署/DockerHubRepo.png)
+![Docker Hub中的Nacos镜像仓库](../Nacos微服务注册中心Docker部署/DockerHubRepo.png)
 
 _图 3：Docker Hub 中的 Nacos 镜像仓库，用于查找可用的镜像版本标签。_
 
@@ -148,13 +148,13 @@ _图 3：Docker Hub 中的 Nacos 镜像仓库，用于查找可用的镜像版�
 
 打开浏览器访问`http:192.168.19.130:8848/nacos`，即可成功访问。
 
-![](../Nacos微服务注册中心Docker部署/NacosPage-1.png)
+![Nacos控制台登录页面](../Nacos微服务注册中心Docker部署/NacosPage-1.png)
 
 _图 4：Nacos 控制台登录页面，输入账号和密码后进入管理界面。_
 
 账号密码均为`nacos`，登陆成功后可以检索全部服务。
 
-![](../Nacos微服务注册中心Docker部署/NacosPage-2.png)
+![Nacos登录后的配置管理页面](../Nacos微服务注册中心Docker部署/NacosPage-2.png)
 
 _图 5：Nacos 登录后的配置管理页面，左侧菜单提供配置、服务和权限等管理入口。_
 

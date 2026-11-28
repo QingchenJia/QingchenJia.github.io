@@ -22,7 +22,7 @@ tags:
 
 访问`docker`官方仓库，检索`RabbitMQ`镜像文件，查看所需版本`Tag`。
 
-![](../RabbitMQ安装和进阶使用/RabbitMQ-DockerImage.png)
+![Docker Hub中的RabbitMQ镜像页面](../RabbitMQ安装和进阶使用/RabbitMQ-DockerImage.png)
 
 _图 1：Docker Hub 中的 RabbitMQ 镜像页面，用于查看镜像及版本信息。_
 
@@ -46,7 +46,7 @@ docker run -e RABBITMQ_DEFAULT_USER=rabbitmq -e RABBITMQ_DEFAULT_PASS=rabbitmq -
 
 通过浏览器访问`http://192.168.19.130:15672`即可进入`RabbitMQ`控制台，成功登陆后进入管理界面。
 
-![](../RabbitMQ安装和进阶使用/RabbitMQ-WebPage.png)
+![RabbitMQ管理控制台页面](../RabbitMQ安装和进阶使用/RabbitMQ-WebPage.png)
 
 _图 2：RabbitMQ 管理控制台，可通过顶部菜单管理连接、交换机、队列和用户。_
 
@@ -339,7 +339,7 @@ public class RabbitmqConfig {
 
 特殊业务环境下，需要向`RabbitMQ`中发送延迟消息。传统的延迟消息需要借助死信交换机，实现起来相对麻烦。`RabbitMQ`提供了一个延迟消息插件`DelayExchange`来实现相同的效果，能够大幅度减少消息交换机和消息队列的多余配置。
 
-![](../RabbitMQ安装和进阶使用/DelayMessage-Plugin.png)
+![RabbitMQ延迟消息插件项目页面](../RabbitMQ安装和进阶使用/DelayMessage-Plugin.png)
 
 _图 3：RabbitMQ 延迟消息插件项目页面，可进入 Releases 下载插件文件。_
 

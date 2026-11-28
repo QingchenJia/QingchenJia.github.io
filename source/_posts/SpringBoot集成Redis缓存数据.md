@@ -20,13 +20,13 @@ tags:
 
 由于`Redis`官方团队仅针对`Linux`系统进行了开发，受限于设备而不得不使用`Windows`操作系统可以选择下载由`Microsoft Archive`团队开发的`Windows`版本，项目访问地址为`https://github.com/microsoftarchive/redis`。
 
-![](../SpringBoot集成Redis缓存数据/Redis-Windows.png)
+![Microsoft Archive的Redis Windows版本仓库](../SpringBoot集成Redis缓存数据/Redis-Windows.png)
 
 _图 1：Microsoft Archive 维护的 Redis Windows 版本仓库，可通过 Releases 下载发行包。_
 
 下载项目`Release`发布中合适版本后，解压文件内容如下。双击运行`redis-server.exe`文件即可启动`Redis`服务，启动前请注意`6379`端口的占用情况。然后可通过运行`redis-cli.exe`即`Redis`客户端程序，进行数据库操作。
 
-![](../SpringBoot集成Redis缓存数据/Redis-path.png)
+![Redis Windows发行包解压后的文件目录](../SpringBoot集成Redis缓存数据/Redis-path.png)
 
 _图 2：Redis Windows 发行包解压后的文件目录，包含服务端和命令行客户端程序。_
 
@@ -48,7 +48,7 @@ _图 2：Redis Windows 发行包解压后的文件目录，包含服务端和命
 
 项目的访问地址为`https://github.com/qishibo/AnotherRedisDesktopManager`，仍然通过`Release`发布下载安装包，一路默认选择即可快速完成安装。
 
-![](../SpringBoot集成Redis缓存数据/AnotherRedisDesktopManager.png)
+![AnotherRedisDesktopManager连接Redis后的管理界面](../SpringBoot集成Redis缓存数据/AnotherRedisDesktopManager.png)
 
 _图 3：AnotherRedisDesktopManager 连接 Redis 后的管理界面，展示服务器、内存和连接状态。_
 
