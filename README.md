@@ -3,7 +3,7 @@
 <div align="center">
 
 <!-- 顶部彩色波浪渐变横幅 -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,35:F59E0B,70:8B5CF6,100:06B6D4&height=210&section=header&text=QingchenJia%20Blog&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Hexo%20%2B%20Redefine%20%E2%80%A2%20Tech%20Notes%20%26%20Practice&descAlignY=62&descSize=18&animation=fadeIn" alt="QingchenJia Blog Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,35:F59E0B,70:8B5CF6,100:06B6D4&height=210&section=header&text=QingchenJia%20Blog&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Hexo%20%2B%20Redefine%20%E2%80%A2%20Tech%20Notes%20%26amp%3B%20Practice&descAlignY=62&descSize=18&animation=fadeIn" alt="QingchenJia Blog Banner" />
 
 <h3>✨ 探索有所得，落笔有所用 ✨</h3>
 
