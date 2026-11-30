@@ -3,7 +3,7 @@ title: 如何高效利用Skill提升Agent能力
 typora-root-url: 如何高效利用Skill提升Agent能力
 date: 2026-11-28 14:23:02
 categories:
-    - 开发工具
+    - AI编程工具
 tags:
     - Skill
     - Antigravity

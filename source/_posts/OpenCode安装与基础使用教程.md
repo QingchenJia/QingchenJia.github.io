@@ -3,7 +3,7 @@ title: OpenCode安装与基础使用教程
 typora-root-url: OpenCode安装与基础使用教程
 date: 2026-07-10 22:17:33
 categories:
-    - 开发工具
+    - AI编程工具
 tags:
     - OpenCode
     - DeepSeek

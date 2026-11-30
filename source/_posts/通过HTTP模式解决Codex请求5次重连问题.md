@@ -3,7 +3,7 @@ title: 通过HTTP模式解决Codex请求5次重连问题
 typora-root-url: 通过HTTP模式解决Codex请求5次重连问题
 date: 2026-07-04 13:08:54
 categories:
-    - 开发工具
+    - AI编程工具
 tags:
     - Codex
     - 代理

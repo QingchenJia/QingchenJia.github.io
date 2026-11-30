@@ -3,7 +3,7 @@ title: PostgreSQL入门与高级特性
 typora-root-url: PostgreSQL入门与高级特性
 date: 2026-05-29 16:18:05
 categories:
-    - 数据服务
+    - 后端开发
 tags:
     - PostgreSQL
     - PostGIS

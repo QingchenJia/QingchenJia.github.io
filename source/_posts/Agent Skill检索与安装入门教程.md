@@ -3,7 +3,7 @@ title: Agent Skill检索与安装入门教程
 typora-root-url: Agent Skill检索与安装入门教程
 date: 2026-11-02 22:50:03
 categories:
-    - 开发工具
+    - AI编程工具
 tags:
     - Codex
     - AI编程工具

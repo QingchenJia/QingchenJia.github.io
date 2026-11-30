@@ -3,7 +3,7 @@ title: LinuxMirrors系统软件源与Docker换源教程
 typora-root-url: LinuxMirrors系统软件源与Docker换源教程
 date: 2026-10-11 20:08:11
 categories:
-    - 系统维护
+    - 服务部署
 tags:
     - Linux
     - Docker
