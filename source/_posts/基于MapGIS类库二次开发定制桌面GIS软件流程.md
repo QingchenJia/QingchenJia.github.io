@@ -3,7 +3,7 @@ title: 基于MapGIS类库二次开发定制桌面GIS软件流程
 typora-root-url: 基于MapGIS类库二次开发定制桌面GIS软件流程
 date: 2026-11-29 15:00:51
 categories:
-    - 开发工具
+    - GIS开发
 tags:
     - MapGIS
     - Visual Studio
@@ -44,6 +44,7 @@ _图1：项目属性“应用程序”页中确认程序集名称、目标框架
 
 1. 切换到左侧的**生成**选项卡，确认顶部**配置**（如 `活动(Debug)`）正确，并将**目标平台**明确设为与本机 MapGIS 组件一致的位数（示例中为 `x64`）。若沿用默认的 `Any CPU` 并勾选首选 32 位，在 64 位 MapGIS 环境中加载组件时容易触发平台不匹配错误。
 2. 在底部的**输出路径**栏点击**浏览**，选择一个固定且容易识别的目录（示例中设为 `..\..\..\ApplicationData\MyDLL\`，对应绝对路径 `D:\ApplicationData\MyDLL\`），避免使用临时目录导致后续引用混乱。
+   > **目录规范建议**：根据 MapGIS 官方文档 [MapGIS“框架+插件”开发模式：让你轻松应对GIS开发！](https://www.mapgis.com/index.php?a=shows&catid=33&id=1122) 的插件存放规范，MapGIS 插件库统一位于软件安装目录下的 `Program/plugin` 文件夹中。实际开发时，**建议将 Visual Studio 项目的插件 DLL 输出路径直接设为 MapGIS 根目录下的 `Program/plugin` 或其子目录**（例如 `D:\Develop\GIS\MapGIS 10\Program\plugin\CustomMapping\`），以便遵循官方插件管理规范，并方便数据中心设计器与宿主程序统一加载。
 3. 保存配置后执行**生成 → 生成解决方案**（或右键当前项目点击**生成**），在底部“输出”窗口确认出现类似 `CustomMapping -> D:\ApplicationData\MyDLL\CustomMapping.dll` 且 `生成: 成功 1 个，失败 0 个` 的日志。打开输出目录可核对已生成 `CustomMapping.dll`（实际加载的插件类库）以及同名的 `CustomMapping.pdb`（供后续源码断点调试使用的符号文件）。
 
 ![在 Visual Studio 项目属性中配置 DLL 输出路径](../基于MapGIS类库二次开发定制桌面GIS软件流程/dll-output-path.png)
