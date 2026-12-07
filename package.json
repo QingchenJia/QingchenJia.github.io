@@ -24,6 +24,6 @@
         "hexo-renderer-marked": "^7.0.1",
         "hexo-renderer-stylus": "^3.0.1",
         "hexo-server": "^3.0.0",
-        "hexo-theme-redefine": "github:QingchenJia/hexo-theme-redefine#blog/fix-article-date"
+        "hexo-theme-redefine": "github:QingchenJia/hexo-theme-redefine#temp"
     }
 }
