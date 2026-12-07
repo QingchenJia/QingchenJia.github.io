@@ -246,7 +246,7 @@ home:
             #   icon: fa-regular fa-folder # can be empty
             # ...... # you can add more
     # Article date format
-    article_date_format: auto # auto, relative, YYYY-MM-DD, YYYY-MM-DD HH:mm:ss etc.
+    article_date_format: YYYY-MM-DD HH:mm:ss # auto, relative, YYYY-MM-DD, YYYY-MM-DD HH:mm:ss etc.
     # Article excerpt length
     excerpt_length: 200 # Max length of article excerpt
     # Article categories visibility
