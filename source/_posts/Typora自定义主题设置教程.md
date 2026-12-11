@@ -86,13 +86,13 @@ _图 5：Claude 主题包中的两个 CSS 文件、`claude_fonts` 字体目录�
 2. 选择“外观”，点击“打开主题文件夹”。
 3. 在弹出的文件资源管理器窗口中，保留这个目录，准备放入主题文件。
 
-Windows 的默认主题目录是：
+Windows 的默认主题目录位于当前用户目录下：
 
 ```text
-%APPDATA%\Typora\themes
+C:\Users\<用户名>\AppData\Roaming\Typora\themes
 ```
 
-也可以按 `Win + R`，粘贴上面的路径并回车。`%APPDATA%` 会指向当前用户的 `AppData\Roaming` 目录，无需手动替换用户名；从 Typora 内点击“打开主题文件夹”，则可以直接定位正在使用的目录。
+请将 `<用户名>` 替换为当前登录的 Windows 用户名。`AppData` 默认属于隐藏文件夹，如果在文件资源管理器中手动查找，需要先开启“显示隐藏的项目”；也可以按 `Win + R` 输入 `%APPDATA%\Typora\themes` 并回车（`%APPDATA%` 等价于当前用户的 `AppData\Roaming` 目录），或者直接通过 Typora 内的“打开主题文件夹”按钮定位到该目录。
 
 #### 2.移动样式文件和字体目录
 
