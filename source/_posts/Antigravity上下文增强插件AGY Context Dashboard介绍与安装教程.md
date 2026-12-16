@@ -14,16 +14,31 @@ tags:
 
 **[AGY Context Dashboard](https://github.com/wycocoyu/agy-context-dashboard)**（插件内显示为 **Antigravity Dashboard**）是一款面向 Antigravity 的开源上下文增强与统计仪表盘插件，基于 MIT 协议开源（从 `ATtacK030130/antigrative-dashboard` 分叉并独立演进）。它在输入框旁常驻一条极简胶囊控件，悬停即可展开各类图表详情，同时在侧边栏提供五视图统计面板，帮助用户直观掌握上下文构成、账户额度、Token 用量与生成速度。
 
+![AGY Context Dashboard 总览：输入框旁的胶囊条与悬停展开的详情卡](<../Antigravity上下文增强插件AGY Context Dashboard介绍与安装教程/hero-zh.png>)
+
 ### 一、核心功能一览
 
 #### 1.输入框旁常驻胶囊条与悬浮详情卡
 
 插件会在 Antigravity 聊天输入框旁挂载紧凑的统计胶囊条，默认支持 `inline`、`footer`、`topbar` 三种显示位置；窗口变窄时会自动收缩为速度、缓存、额度环和上下文四个图标，避免遮挡宿主原有按钮。将鼠标悬停在对应指标上（或点击）即可展开四类详情卡：
 
+![输入框旁常驻胶囊条与窄窗口四图标收缩布局](<../Antigravity上下文增强插件AGY Context Dashboard介绍与安装教程/responsive-zh.png>)
+
 - **上下文窗口与 8 分类构成图**：展示最近一次请求开始时的上下文占用比例、历史压缩次数与压缩趋势折线图。支持钻取宿主的 8 分类上下文构成，可在 `Bar`（条形分布）、`List`（列表明细）和 `Map`（百格点阵）三种可视化形式间切换，并提供双 `20K` 配置预算监控，方便判断何时执行 `/compact` 压缩会话。
+
+    ![上下文窗口占用比例与 8 分类构成详情卡](<../Antigravity上下文增强插件AGY Context Dashboard介绍与安装教程/context-zh.png>)
+
 - **真实账户额度卡**：直接读取本机账户接口返回的数据（不靠字数估算），按模型组分别展示第一方 `Gemini`、单独 `Argon` 周额度以及共享 `3p`（显示为 `Claude`）的 5 小时/周剩余额度、重置倒计时与周期时间基准线。
+
+    ![Gemini、Argon 与 Claude 分组额度剩余与重置倒计时](<../Antigravity上下文增强插件AGY Context Dashboard介绍与安装教程/quota-zh.png>)
+
 - **Token 用量与缓存命中率卡**：胶囊条上显式展示总 Token 与缓存命中率（命中缓存可显著降低重复输入的延迟与开销），悬停可查看未缓存输入、缓存读取、输出、缓存写入明细及零缓存未命中波动情况。
+
+    ![Token 用量明细与缓存命中率指标卡](<../Antigravity上下文增强插件AGY Context Dashboard介绍与安装教程/widget-zh.png>)
+
 - **生成速度卡**：展示会话解码速率 TPS（Tokens Per Second，每秒生成的 Token 数）、端到端（E2E）速率、首字延迟 TTFT（Time To First Token，发出请求到收到首个字的时间）以及解码峰值。
+
+    ![解码速率 TPS、E2E 速率、首字延迟与解码峰值](<../Antigravity上下文增强插件AGY Context Dashboard介绍与安装教程/speed-zh.png>)
 
 #### 2.侧边栏五视图统计面板
 
@@ -36,6 +51,10 @@ tags:
 | 请求日志 | 请求级别的耗时、Token 与缓存明细，便于定位单次异常消耗 |
 | 会话 | 当前会话的 Token 消耗、缓存命中率、预估费用与会话审计信息 |
 | 全局洞察 | 跨会话总览，集中展示 Credits 额度、累计消耗、预估费用、近 7 天柱状图与活跃热力图 |
+
+![侧边栏会话视图：当前会话 Token 消耗、缓存命中率与预估费用](<../Antigravity上下文增强插件AGY Context Dashboard介绍与安装教程/panel-session-zh.png>)
+
+![侧边栏全局洞察视图：Credits 额度、累计消耗、7 天柱状图与活跃热力图](<../Antigravity上下文增强插件AGY Context Dashboard介绍与安装教程/panel-insights-zh.png>)
 
 侧边栏支持经典标签页切换，也支持在外观设置中切换为可折叠手风琴滚动布局，方便同时展开多个视图进行对照。
 
